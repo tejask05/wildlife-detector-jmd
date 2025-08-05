@@ -1,0 +1,16 @@
+# The root path to your dataset.
+# The '..' means go up one directory from where we'll run the training command.
+path: C:\Users\Tejas\PycharmProjects\wildlife-detector-jmd\data\processed\wildlife_dataset
+
+# Define the train, validation, and test image directories
+# (relative to the 'path' above)
+train: images/train
+val: images/valid
+test: images/test
+
+# --- Class Names ---
+# These MUST be in the correct order of the IDs we assigned in the auto-labeler.
+names:
+  0: koala
+  1: wombat
+  2: tasmanian_devil

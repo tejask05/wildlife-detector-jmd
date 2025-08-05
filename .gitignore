@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large Data and Model Files
+data/
+runs/
+
+# IDE files
+.idea/
+*.iml
+
+# Log files
+*.csv
